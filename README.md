@@ -31,39 +31,6 @@ This project uses movie metadata from the [TMDb Movie Metadata Dataset on Kaggle
 
 ---
 
-## 📂 Project Structure
-
-```plaintext
-Movie-Recommendation-System/
-│
-├── .devcontainer/                  # Dev container configuration
-│   └── devcontainer.json
-│
-├── artifacts/                      # Saved model artifacts
-│   └── movie_list.pkl
-│
-├── python/                         # Conda environment-related files
-│   ├── conda-meta/
-│   ├── etc/
-│   └── .nonadmin
-│
-├── src/                            # Source code
-│   ├── utils/
-│   │   └── __init__.py             # Utility functions
-│   └── __init__.py
-│
-├── venv/                           # Python virtual environment
-│
-├── .gitignore                      # Git ignore file
-├── LICENSE                         # Project license
-├── app.py                          # Main Streamlit application
-├── requirements.txt                # Required Python packages
-├── Movie Recommender System Data analysis.ipynb   # EDA & logic notebook
-└── README.md                       # Project documentation
-
-````
----
-
 ## 🧠 How It Works
 
 1. User selects a movie from the dropdown menu.
@@ -73,16 +40,7 @@ Movie-Recommendation-System/
 
 ---
 
-## 🛠️ Installation
 
-To run this project locally:
-
-```bash
-git clone https://github.com/Shravan4598/Movie-Recommendation-System.git
-cd Movie-Recommendation-System
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 Make sure you have Python 3.7+ installed.
 
@@ -111,13 +69,6 @@ Explore the deployed web app here:
 
 ---
 
-## ✨ Credits
-
-* Developed by **[Shravan Kumar Pandey](https://github.com/Shravan4598)**
-* Dataset: [TMDb Movie Metadata - Kaggle](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
-* Posters and movie data from [The Movie Database (TMDb)](https://www.themoviedb.org/)
-
----
 
 ## 📃 License
 
